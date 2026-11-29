@@ -4,8 +4,14 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="tv4aONcBZu0gNLBD_gzD-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Entity" vertex="1">
-          <mxGeometry height="40" width="100" x="240" y="90" as="geometry" />
+        <mxCell id="tv4aONcBZu0gNLBD_gzD-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="CLIENTE" vertex="1">
+          <mxGeometry height="40" width="100" x="200" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="iL6huvAifvMCeCNccnJC-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="PRODUCTO" vertex="1">
+          <mxGeometry height="40" width="100" x="510" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="iL6huvAifvMCeCNccnJC-2" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="PROVEEDOR" vertex="1">
+          <mxGeometry height="40" width="100" x="840" y="250" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
